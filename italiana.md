@@ -15,3 +15,9 @@ La cocina italiana destaca por sus ingredientes frescos, sabores tradicionales y
 - Agua con gas.
 - Limonada.
 - Jugo de frutas.
+
+## Consejos
+
+- Utilizar ingredientes frescos.
+- Servir la pasta inmediatamente después de prepararla.
+- Acompañar los platos con pan artesanal.
