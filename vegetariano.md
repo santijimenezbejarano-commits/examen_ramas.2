@@ -9,3 +9,9 @@ El **menú vegetariano** se basa en alimentos de origen vegetal como verduras, f
 * Lasaña de verduras
 * Hamburguesa vegetal
 * Ensalada de quinoa
+
+## bebidas pricipales
+
+* bebida 1
+* bebida 2
+* bebida 3
