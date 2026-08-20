@@ -9,3 +9,9 @@ El **menú mediterráneo** se caracteriza por alimentos frescos y saludables com
 * Ensalada griega
 * Paella
 * Pescado al horno
+
+## bebidas pricipales
+
+* bebida 1
+* bebida 2
+* bebida 3
