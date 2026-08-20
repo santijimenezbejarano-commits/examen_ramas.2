@@ -15,3 +15,10 @@ El **menú mediterráneo** se caracteriza por alimentos frescos y saludables com
 * bebida 1
 * bebida 2
 * bebida 3
+
+## consejos
+
+* 🫒 Usar aceite de oliva.
+* 🐟 Incluir pescado y mariscos.
+* 🥗 Agregar verduras frescas.
+* 🍋 Usar hierbas y limón para dar sabor.
