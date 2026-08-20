@@ -1,1 +1,5 @@
 # menu mediterraneo
+
+## descripcion
+
+El **menú mediterráneo** se caracteriza por alimentos frescos y saludables como verduras, frutas, pescado, aceite de oliva, cereales y legumbres. Incluye platos ligeros, variados y llenos de sabor.
