@@ -9,3 +9,9 @@ El **menú chino** se caracteriza por sus sabores variados y el uso de ingredien
 * Arroz frito
 * Chow mein
 * Rollitos primavera
+
+## bebidas pricipales
+
+* bebida 1
+* bebida 2
+* bebida 3
