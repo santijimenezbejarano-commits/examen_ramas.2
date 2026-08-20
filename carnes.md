@@ -15,3 +15,10 @@ El **menú de carnes** ofrece diferentes preparaciones de carne de res, cerdo, p
 * bebida 1
 * bebida 2
 * bebida 3
+
+## consejos
+
+* 🥩 Elegir carnes de buena calidad.
+* 🥗 Acompañar con verduras o ensalada.
+* 🧂 Usar condimentos equilibrados.
+* 🍽️ Variar las formas de preparación.
