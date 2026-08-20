@@ -15,3 +15,10 @@ El **menú francés** se caracteriza por su elegancia y variedad, con platos ela
 * bebida 1
 * bebida 2
 * bebida 3
+
+## consejos
+
+* 🧀 Combinar quesos y carnes.
+* 🥖 Incluir pan fresco.
+* 🍷 Equilibrar sabores y texturas.
+* 🍰 Terminar con un postre tradicional.
