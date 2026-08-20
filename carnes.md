@@ -9,3 +9,9 @@ El **menú de carnes** ofrece diferentes preparaciones de carne de res, cerdo, p
 * Carne a la parrilla
 * Hamburguesa
 * Pollo al horno
+
+## bebidas pricipales
+
+* bebida 1
+* bebida 2
+* bebida 3
