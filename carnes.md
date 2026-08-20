@@ -3,3 +3,9 @@
 ## descripcion
 
 El **menú de carnes** ofrece diferentes preparaciones de carne de res, cerdo, pollo o cordero, acompañadas de verduras, arroz, papas o ensaladas. Se caracteriza por ser variado, sabroso y nutritivo.
+
+## platos pricipales
+
+* Carne a la parrilla
+* Hamburguesa
+* Pollo al horno
