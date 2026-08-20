@@ -1,1 +1,5 @@
 ## menu comida china
+
+## descripcion
+
+El **menú chino** se caracteriza por sus sabores variados y el uso de ingredientes como arroz, verduras, carnes, salsa de soya y especias. Incluye platos como arroz chino, rollitos primavera, pollo agridulce y fideos.
