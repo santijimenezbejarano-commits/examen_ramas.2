@@ -10,3 +10,9 @@ El **menú indio** se caracteriza por una gran variedad de sabores, aromas y esp
 * Curry de pollo
 * Biryani
 * Naan
+
+## bebidas principales
+
+* bebida 1
+* Bebida 2
+* bebida 3
