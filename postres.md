@@ -15,3 +15,12 @@ El **menú de postres** incluye preparaciones dulces como tortas, helados, fruta
 * bebida 1
 * bebida 2
 * bebida 3
+
+## consejos
+
+
+* 🍰 Ofrecer variedad de postres.
+* 🍓 Incluir frutas frescas.
+* 🍫 Combinar diferentes sabores y texturas.
+* 🍨 Cuidar la presentación.
+* 🍯 Equilibrar el nivel de dulzor.
