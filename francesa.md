@@ -9,3 +9,9 @@ El **menú francés** se caracteriza por su elegancia y variedad, con platos ela
 * Ratatouille
 * Quiche Lorraine
 * Coq au vin
+
+## bebidas principales
+
+* bebida 1
+* bebida 2
+* bebida 3
