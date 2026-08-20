@@ -15,3 +15,8 @@ La cocina mexicana combina maíz, frijoles, chiles, carnes y diferentes especias
 - Agua de horchata
 - Agua de jamaica
 - Chocolate caliente
+
+## Consejos
+
+- Utilizar ingredientes frescos.
+- Ajustar el nivel de picante al gusto.
